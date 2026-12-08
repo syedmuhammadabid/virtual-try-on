@@ -1,0 +1,80 @@
+{
+  "status": "OK",
+  "review_reasons": [],
+  "checks": {
+    "canvas_matches_reference": true,
+    "opaque_pixels": 173093,
+    "opaque_max_diff_vs_mannequin": 0,
+    "overlay_on_output_diff_on_opaque_px": 0,
+    "overlay_on_output_diff_outside_edge_px": 0,
+    "overlay_on_reference_px_differing": 1032,
+    "overlay_on_reference_px_differing_outside_repaired": 0,
+    "edge_pixels": 7316,
+    "edge_backdrop_bleed_pct": 0.0,
+    "repaired_base_pixels": 1063,
+    "repaired_base_pct_of_canvas": 0.068,
+    "garment_bbox": [
+      287,
+      195,
+      821,
+      665
+    ],
+    "components": 1,
+    "max_warp_shift_px": 47.5,
+    "sleeve_rotation_deg": {
+      "l": 13.5,
+      "r": -11.8
+    }
+  },
+  "segmentation": {
+    "backdrop_lab": [
+      235.0,
+      128.0,
+      128.0
+    ],
+    "components": 1,
+    "real_gaps_kept": 2
+  },
+  "fit": {
+    "src_bbox": [
+      53,
+      38,
+      569,
+      584
+    ],
+    "src_armpit_row": 322,
+    "dst_box": [
+      296,
+      196,
+      816,
+      664
+    ],
+    "sleeve_rotation_deg": {
+      "l": 13.5,
+      "r": -11.8
+    },
+    "landmarks": [
+      "collar",
+      "hem_l",
+      "hem_r",
+      "sh1_l",
+      "sh1_r",
+      "sh2_l",
+      "sh2_r",
+      "armpit_l",
+      "armpit_r",
+      "sleeve_axis_l",
+      "sleeve_axis_r"
+    ],
+    "max_warp_shift_px": 47.5
+  },
+  "detail_views": [],
+  "source_size": "627x627",
+  "product": "samples/products/02_men_half_zip_midlayer/burgundy_fleece.png",
+  "mannequin": "mannequins/men_mannequin.png",
+  "category": "top_long",
+  "outputs": {
+    "mannequin": "burgundy_fleece_mannequin.png",
+    "transparent": "burgundy_fleece_transparent.png"
+  }
+}

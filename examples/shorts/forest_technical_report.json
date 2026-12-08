@@ -1,0 +1,73 @@
+{
+  "status": "OK",
+  "review_reasons": [],
+  "checks": {
+    "canvas_matches_reference": true,
+    "opaque_pixels": 56179,
+    "opaque_max_diff_vs_mannequin": 0,
+    "overlay_on_output_diff_on_opaque_px": 0,
+    "overlay_on_output_diff_outside_edge_px": 0,
+    "overlay_on_reference_px_differing": 465,
+    "overlay_on_reference_px_differing_outside_repaired": 0,
+    "edge_pixels": 2862,
+    "edge_backdrop_bleed_pct": 0.0,
+    "repaired_base_pixels": 476,
+    "repaired_base_pct_of_canvas": 0.03,
+    "garment_bbox": [
+      405,
+      628,
+      711,
+      862
+    ],
+    "components": 1,
+    "max_warp_shift_px": 37.5,
+    "sleeve_rotation_deg": null
+  },
+  "segmentation": {
+    "backdrop_lab": [
+      233.0,
+      128.0,
+      128.0
+    ],
+    "components": 1,
+    "real_gaps_kept": 0
+  },
+  "fit": {
+    "src_bbox": [
+      37,
+      84,
+      591,
+      559
+    ],
+    "src_crotch_row": 424,
+    "dst_box": [
+      424,
+      628,
+      692,
+      846
+    ],
+    "landmarks": [
+      "waist_l",
+      "waist_r",
+      "crotch",
+      "hem_ol",
+      "hem_il",
+      "hem_ir",
+      "hem_or",
+      "mid_ol",
+      "mid_il",
+      "mid_ir",
+      "mid_or"
+    ],
+    "max_warp_shift_px": 37.5
+  },
+  "detail_views": [],
+  "source_size": "627x627",
+  "product": "samples/products/07_men_shorts/forest_technical.png",
+  "mannequin": "mannequins/men_mannequin.png",
+  "category": "bottom_short",
+  "outputs": {
+    "mannequin": "forest_technical_mannequin.png",
+    "transparent": "forest_technical_transparent.png"
+  }
+}

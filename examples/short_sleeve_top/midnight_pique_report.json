@@ -1,0 +1,73 @@
+{
+  "status": "OK",
+  "review_reasons": [],
+  "checks": {
+    "canvas_matches_reference": true,
+    "opaque_pixels": 124354,
+    "opaque_max_diff_vs_mannequin": 0,
+    "overlay_on_output_diff_on_opaque_px": 0,
+    "overlay_on_output_diff_outside_edge_px": 0,
+    "overlay_on_reference_px_differing": 913,
+    "overlay_on_reference_px_differing_outside_repaired": 0,
+    "edge_pixels": 4154,
+    "edge_backdrop_bleed_pct": 0.0,
+    "repaired_base_pixels": 987,
+    "repaired_base_pct_of_canvas": 0.063,
+    "garment_bbox": [
+      355,
+      196,
+      759,
+      642
+    ],
+    "components": 1,
+    "max_warp_shift_px": 37.9,
+    "sleeve_rotation_deg": null
+  },
+  "segmentation": {
+    "backdrop_lab": [
+      235.0,
+      128.0,
+      128.0
+    ],
+    "components": 1,
+    "real_gaps_kept": 0
+  },
+  "fit": {
+    "src_bbox": [
+      53,
+      35,
+      572,
+      586
+    ],
+    "src_armpit_row": 279,
+    "dst_box": [
+      349,
+      196,
+      765,
+      652
+    ],
+    "landmarks": [
+      "collar",
+      "armpit_l",
+      "armpit_r",
+      "tip_l",
+      "tip_r",
+      "hem_l",
+      "hem_r",
+      "sh1_l",
+      "sh1_r",
+      "sh2_l",
+      "sh2_r"
+    ],
+    "max_warp_shift_px": 37.9
+  },
+  "detail_views": [],
+  "source_size": "627x627",
+  "product": "samples/products/01_men_polo/midnight_pique.png",
+  "mannequin": "mannequins/men_mannequin.png",
+  "category": "top_short",
+  "outputs": {
+    "mannequin": "midnight_pique_mannequin.png",
+    "transparent": "midnight_pique_transparent.png"
+  }
+}
